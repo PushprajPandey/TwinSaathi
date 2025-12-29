@@ -32,6 +32,7 @@ GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
 JWT_SECRET=your_jwt_secret
 PORT=5000
+GEMINI_API_KEY=your_gemini_key
 ```
 
 ### Frontend Environment Setup

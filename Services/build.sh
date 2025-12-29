@@ -1,0 +1,1 @@
+docker build -t twinsaathi -f Dockerfile .
